@@ -1,6 +1,6 @@
 {
   "version": "3.2.0-ai-engine",
-  "updatedAt": "2026-10-31T09:40:09.913993Z",
+  "updatedAt": "2026-12-16T19:34:03.749Z",
   "liveStatusAvailable": false,
   "aiEngineStatus": "ACTIVE",
   "totalPdfAnalyzed": 482,
@@ -9,17 +9,17 @@
   "syncFrequency": "7 veces al día (01:00, 04:00, 10:00, 13:00, 16:00, 19:00, 22:00 UTC)",
   "source": "Google Drive Sync (Carpetas Oficiales Vuelos CPSL)",
   "flights": {
-    "LA1354_2026-12-17_UIO_GYE": {
-      "flightNumber": "LA 1354",
-      "flightCode": "LA1354_2026-12-17_UIO_GYE",
+    "LA1377_2026-12-17_UIO_GYE": {
+      "flightNumber": "LA 1377",
+      "flightCode": "LA1377_2026-12-17_UIO_GYE",
       "airline": "LATAM Airlines",
-      "callsign": "LA1354_2026-12-17_UIO_GYE",
-      "reservationCode": "KJVLJJ",
+      "callsign": "LA1377_2026-12-17_UIO_GYE",
+      "reservationCode": "KJ***J",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
-      "sourcePdf": "Latam Airlines - CUV.pdf",
-      "sourcePath": " / Latam Airlines - CUV.pdf",
+      "sourcePdf": "LATAM App Itinerario Actualizado KJVLJJ (17 Dic 2026)",
+      "sourcePath": " / Actualización Reserva KJVLJJ · Lourdes Patiño · Gratitud E31 Lima",
       "route": {
         "origin": "UIO",
         "originCity": "Quito",
@@ -29,12 +29,12 @@
         "destinationAirport": "Aeropuerto Internacional José Joaquín de Olmedo",
         "isDirect": true,
         "stops": 0,
-        "flightDuration": "2h 15m"
+        "flightDuration": "0h 53m"
       },
       "schedule": {
         "departureDate": "2026-12-17",
-        "scheduledDeparture": "2026-12-17T06:00:00-05:00",
-        "scheduledArrival": "2026-12-17T07:09:00-05:00",
+        "scheduledDeparture": "2026-12-17T16:45:00-05:00",
+        "scheduledArrival": "2026-12-17T17:38:00-05:00",
         "estimatedDeparture": null,
         "estimatedArrival": null,
         "actualDeparture": null,
@@ -46,27 +46,27 @@
       "delayMinutes": null,
       "terminal": "T1",
       "gate": "Confirmándose en aeropuerto",
-      "baggageClaim": "Por confirmar en arribo",
+      "baggageClaim": "Conexión en Guayaquil (espera 2h 22m hacia LA 1448)",
       "logistics": {
-        "pickupLocation": "Puerta de Salida de Arribos (Aeropuerto Olmedo GYE)",
-        "destination": "Sede Guayaquil (Hospedaje por coordinar con Dirección de Sede) (Guayaquil, Ecuador)",
-        "driverPickupEstimated": "30 min posteriores al aterrizaje",
-        "driverNote": "Coordinación de bienvenida y traslado con Dirección de Sede Guayaquil."
+        "pickupLocation": "Tramo 1 de conexión en Aeropuerto José Joaquín de Olmedo (GYE · espera 2h 22m para LA 1448 a las 20:00)",
+        "destination": "Conexión hacia Lima (Vuelo LA 1448 · Llegada LIM 21:55)",
+        "driverPickupEstimated": "Conexión interna GYE (2h 22m)",
+        "driverNote": "Cambio de avión en Guayaquil rumbo a Lima (LA 1448 sale 20:00, aterriza en LIM 21:55)."
       },
-      "radarUrl": "https://www.flightradar24.com/data/flights/la1354",
+      "radarUrl": "https://www.flightradar24.com/data/flights/la1377",
       "checkInUrl": "https://www.latamairlines.com/pe/es/check-in"
     },
-    "LA1430_2026-12-17_GYE_LIM": {
-      "flightNumber": "LA 1430",
-      "flightCode": "LA1430_2026-12-17_GYE_LIM",
+    "LA1448_2026-12-17_GYE_LIM": {
+      "flightNumber": "LA 1448",
+      "flightCode": "LA1448_2026-12-17_GYE_LIM",
       "airline": "LATAM Airlines",
-      "callsign": "LA1430_2026-12-17_GYE_LIM",
-      "reservationCode": "KJVLJJ",
+      "callsign": "LA1448_2026-12-17_GYE_LIM",
+      "reservationCode": "KJ***J",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
-      "sourcePdf": "Latam Airlines - CUV.pdf",
-      "sourcePath": " / Latam Airlines - CUV.pdf",
+      "sourcePdf": "LATAM App Itinerario Actualizado KJVLJJ (17 Dic 2026)",
+      "sourcePath": " / Actualización Reserva KJVLJJ · Lourdes Patiño · Gratitud E31 Lima",
       "route": {
         "origin": "GYE",
         "originCity": "Guayaquil",
@@ -76,12 +76,12 @@
         "destinationAirport": "Aeropuerto Internacional Jorge Chávez",
         "isDirect": true,
         "stops": 0,
-        "flightDuration": "2h 15m"
+        "flightDuration": "1h 55m"
       },
       "schedule": {
         "departureDate": "2026-12-17",
-        "scheduledDeparture": "2026-12-17T09:05:00-05:00",
-        "scheduledArrival": "2026-12-17T11:00:00-05:00",
+        "scheduledDeparture": "2026-12-17T20:00:00-05:00",
+        "scheduledArrival": "2026-12-17T21:55:00-05:00",
         "estimatedDeparture": null,
         "estimatedArrival": null,
         "actualDeparture": null,
@@ -95,12 +95,12 @@
       "gate": "Confirmándose en aeropuerto",
       "baggageClaim": "Por confirmar en arribo",
       "logistics": {
-        "pickupLocation": "Puerta de Llegadas Internacionales (Aeropuerto Internacional Jorge Chávez)",
+        "pickupLocation": "Puerta de Llegadas Internacionales (Aeropuerto Internacional Jorge Chávez · Arribo 21:55 hrs)",
         "destination": "Hotel Jose Antonio Deluxe Miraflores (Calle Bellavista 133, Miraflores, Lima 15074, Perú)",
-        "driverPickupEstimated": "30 min posteriores al aterrizaje",
-        "driverNote": "El conductor te contactará 1h antes por WhatsApp con datos del auto y placa oficial."
+        "driverPickupEstimated": "22:25 hrs (30 min posteriores al aterrizaje 21:55)",
+        "driverNote": "El conductor te contactará 1h antes por WhatsApp con datos del auto y placa oficial para llevarte al Hotel José Antonio Deluxe."
       },
-      "radarUrl": "https://www.flightradar24.com/data/flights/la1430",
+      "radarUrl": "https://www.flightradar24.com/data/flights/la1448",
       "checkInUrl": "https://www.latamairlines.com/pe/es/check-in"
     },
     "LA1449_2026-12-20_LIM_GYE": {
@@ -108,7 +108,7 @@
       "flightCode": "LA1449_2026-12-20_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1449_2026-12-20_LIM_GYE",
-      "reservationCode": "KJVLJJ",
+      "reservationCode": "KJ***J",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -155,7 +155,7 @@
       "flightCode": "LA1369_2026-12-21_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1369_2026-12-21_GYE_UIO",
-      "reservationCode": "KJVLJJ",
+      "reservationCode": "KJ***J",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -202,7 +202,7 @@
       "flightCode": "LA1354_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1354_2026-09-04_LIM_UIO",
-      "reservationCode": "KJVLJJ",
+      "reservationCode": "KJ***J",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -249,7 +249,7 @@
       "flightCode": "LA1430_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1430_2026-09-04_LIM_UIO",
-      "reservationCode": "AKVVMJ",
+      "reservationCode": "AK***J",
       "passengers": [
         "HAYDIN MENDOZA CLAVIJO"
       ],
@@ -296,7 +296,7 @@
       "flightCode": "LA1449_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1449_2026-09-04_LIM_UIO",
-      "reservationCode": "AKVVMJ",
+      "reservationCode": "AK***J",
       "passengers": [
         "HAYDIN MENDOZA CLAVIJO"
       ],
@@ -343,7 +343,7 @@
       "flightCode": "LA1369_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1369_2026-09-04_LIM_UIO",
-      "reservationCode": "DJBJJD",
+      "reservationCode": "DJ***D",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -390,7 +390,7 @@
       "flightCode": "LA2393_2026-11-04_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2026-11-04_MDE_LIM",
-      "reservationCode": "KISDVI",
+      "reservationCode": "KI***I",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -437,7 +437,7 @@
       "flightCode": "LA4972_2026-11-09_LIM_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA4972_2026-11-09_LIM_BOG",
-      "reservationCode": "KISDVI",
+      "reservationCode": "KI***I",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -484,7 +484,7 @@
       "flightCode": "LA4018_2026-11-09_BOG_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA4018_2026-11-09_BOG_MDE",
-      "reservationCode": "KISDVI",
+      "reservationCode": "KI***I",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -531,7 +531,7 @@
       "flightCode": "LA2393_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2026-09-04_LIM_UIO",
-      "reservationCode": "IRKDAM",
+      "reservationCode": "IR***M",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -578,7 +578,7 @@
       "flightCode": "LA4972_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA4972_2026-09-04_LIM_UIO",
-      "reservationCode": "KISDVI",
+      "reservationCode": "KI***I",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -625,7 +625,7 @@
       "flightCode": "LA4018_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA4018_2026-09-04_LIM_UIO",
-      "reservationCode": "KISDVI",
+      "reservationCode": "KI***I",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -672,7 +672,7 @@
       "flightCode": "LA2393_2026-11-11_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2026-11-11_MDE_LIM",
-      "reservationCode": "FEPVBL",
+      "reservationCode": "FE***L",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -719,7 +719,7 @@
       "flightCode": "LA2392_2026-11-16_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2026-11-16_LIM_MDE",
-      "reservationCode": "FEPVBL",
+      "reservationCode": "FE***L",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -766,7 +766,7 @@
       "flightCode": "LA2392_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2026-09-04_LIM_UIO",
-      "reservationCode": "IRKDAM",
+      "reservationCode": "IR***M",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -813,7 +813,7 @@
       "flightCode": "LA1445_2026-11-12_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1445_2026-11-12_UIO_LIM",
-      "reservationCode": "DXWUSX",
+      "reservationCode": "DX***X",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -860,7 +860,7 @@
       "flightCode": "LA1444_2026-11-15_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1444_2026-11-15_LIM_UIO",
-      "reservationCode": "DXWUSX",
+      "reservationCode": "DX***X",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -907,7 +907,7 @@
       "flightCode": "LA1445_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1445_2026-09-04_LIM_UIO",
-      "reservationCode": "DXWUSX",
+      "reservationCode": "DX***X",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -954,7 +954,7 @@
       "flightCode": "LA1444_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1444_2026-09-04_LIM_UIO",
-      "reservationCode": "YVCUJD",
+      "reservationCode": "YV***D",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -1001,7 +1001,7 @@
       "flightCode": "LA1351_2026-10-23_UIO_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1351_2026-10-23_UIO_GYE",
-      "reservationCode": "WEHJEI",
+      "reservationCode": "WE***I",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -1048,7 +1048,7 @@
       "flightCode": "LA1430_2026-10-23_GYE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1430_2026-10-23_GYE_LIM",
-      "reservationCode": "WEHJEI",
+      "reservationCode": "WE***I",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -1095,7 +1095,7 @@
       "flightCode": "LA1429_2026-10-26_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1429_2026-10-26_LIM_GYE",
-      "reservationCode": "WEHJEI",
+      "reservationCode": "WE***I",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -1142,7 +1142,7 @@
       "flightCode": "LA1414_2026-10-26_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1414_2026-10-26_GYE_UIO",
-      "reservationCode": "JGIWQZ",
+      "reservationCode": "JG***Z",
       "passengers": [
         "CARLOS BRUNIS VILLACIS"
       ],
@@ -1189,7 +1189,7 @@
       "flightCode": "LA1351_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1351_2026-09-04_LIM_UIO",
-      "reservationCode": "DJBJJD",
+      "reservationCode": "DJ***D",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -1236,7 +1236,7 @@
       "flightCode": "LA1429_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1429_2026-09-04_LIM_UIO",
-      "reservationCode": "QULMWE",
+      "reservationCode": "QU***E",
       "passengers": [
         "JERRY NOLE CONTRERAS"
       ],
@@ -1283,7 +1283,7 @@
       "flightCode": "LA1414_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1414_2026-09-04_LIM_UIO",
-      "reservationCode": "DCYBOW",
+      "reservationCode": "DC***W",
       "passengers": [
         "DIEGO BRAVO FIGUEROA"
       ],
@@ -1330,7 +1330,7 @@
       "flightCode": "LA1425_2026-10-22_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1425_2026-10-22_UIO_LIM",
-      "reservationCode": "YVCUJD",
+      "reservationCode": "YV***D",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -1377,7 +1377,7 @@
       "flightCode": "LA1444_2026-10-25_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1444_2026-10-25_LIM_UIO",
-      "reservationCode": "YVCUJD",
+      "reservationCode": "YV***D",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -1424,7 +1424,7 @@
       "flightCode": "LA1425_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1425_2026-09-04_LIM_UIO",
-      "reservationCode": "MRVXID",
+      "reservationCode": "MR***D",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -1471,7 +1471,7 @@
       "flightCode": "LA1351_2026-10-09_UIO_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1351_2026-10-09_UIO_GYE",
-      "reservationCode": "NMLGFJ",
+      "reservationCode": "NM***J",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -1518,7 +1518,7 @@
       "flightCode": "LA1430_2026-10-09_GYE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1430_2026-10-09_GYE_LIM",
-      "reservationCode": "NMLGFJ",
+      "reservationCode": "NM***J",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -1565,7 +1565,7 @@
       "flightCode": "LA1449_2026-10-12_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1449_2026-10-12_LIM_GYE",
-      "reservationCode": "NMLGFJ",
+      "reservationCode": "NM***J",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -1612,7 +1612,7 @@
       "flightCode": "LA1407_2026-10-13_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1407_2026-10-13_GYE_UIO",
-      "reservationCode": "NMLGFJ",
+      "reservationCode": "NM***J",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -1659,7 +1659,7 @@
       "flightCode": "LA1407_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1407_2026-09-04_LIM_UIO",
-      "reservationCode": "NMLGFJ",
+      "reservationCode": "NM***J",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -1706,7 +1706,7 @@
       "flightCode": "LA4905_2026-10-12_LIM_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA4905_2026-10-12_LIM_BOG",
-      "reservationCode": "DGNZLJ",
+      "reservationCode": "DG***J",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -1753,7 +1753,7 @@
       "flightCode": "LA4905_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA4905_2026-09-04_LIM_UIO",
-      "reservationCode": "UVHZFV",
+      "reservationCode": "UV***V",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -1800,7 +1800,7 @@
       "flightCode": "LA1425_2026-10-08_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1425_2026-10-08_UIO_LIM",
-      "reservationCode": "MRVXID",
+      "reservationCode": "MR***D",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -1847,7 +1847,7 @@
       "flightCode": "LA1429_2026-10-12_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1429_2026-10-12_LIM_GYE",
-      "reservationCode": "MRVXID",
+      "reservationCode": "MR***D",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -1894,7 +1894,7 @@
       "flightCode": "LA1414_2026-10-12_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1414_2026-10-12_GYE_UIO",
-      "reservationCode": "MRVXID",
+      "reservationCode": "MR***D",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -1941,7 +1941,7 @@
       "flightCode": "LA2393_2026-09-30_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2026-09-30_MDE_LIM",
-      "reservationCode": "JZZLZJ",
+      "reservationCode": "JZ***J",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -1988,7 +1988,7 @@
       "flightCode": "LA2392_2026-10-05_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2026-10-05_LIM_MDE",
-      "reservationCode": "JZZLZJ",
+      "reservationCode": "JZ***J",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -2035,7 +2035,7 @@
       "flightCode": "LA1412_2026-10-26_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1412_2026-10-26_GYE_UIO",
-      "reservationCode": "WEHJEI",
+      "reservationCode": "WE***I",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -2082,7 +2082,7 @@
       "flightCode": "LA1412_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1412_2026-09-04_LIM_UIO",
-      "reservationCode": "WEHJEI",
+      "reservationCode": "WE***I",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -2129,7 +2129,7 @@
       "flightCode": "LA1437_2026-09-18_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-09-18_UIO_LIM",
-      "reservationCode": "WEHJEI",
+      "reservationCode": "WE***I",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -2176,7 +2176,7 @@
       "flightCode": "LA1429_2026-09-21_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1429_2026-09-21_LIM_GYE",
-      "reservationCode": "WEHJEI",
+      "reservationCode": "WE***I",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -2223,7 +2223,7 @@
       "flightCode": "LA1414_2026-09-21_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1414_2026-09-21_GYE_UIO",
-      "reservationCode": "WEHJEI",
+      "reservationCode": "WE***I",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -2270,7 +2270,7 @@
       "flightCode": "LA1437_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-09-04_LIM_UIO",
-      "reservationCode": "KMDURU",
+      "reservationCode": "KM***U",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -2317,7 +2317,7 @@
       "flightCode": "LA1437_2026-09-03_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-09-03_UIO_LIM",
-      "reservationCode": "JYUAGO",
+      "reservationCode": "JY***O",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -2364,7 +2364,7 @@
       "flightCode": "LA1429_2026-09-07_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1429_2026-09-07_LIM_GYE",
-      "reservationCode": "JYUAGO",
+      "reservationCode": "JY***O",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -2411,7 +2411,7 @@
       "flightCode": "LA1414_2026-09-07_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1414_2026-09-07_GYE_UIO",
-      "reservationCode": "JYUAGO",
+      "reservationCode": "JY***O",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -2458,7 +2458,7 @@
       "flightCode": "LA1351_2026-09-04_UIO_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1351_2026-09-04_UIO_GYE",
-      "reservationCode": "DJBJJD",
+      "reservationCode": "DJ***D",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -2505,7 +2505,7 @@
       "flightCode": "LA1430_2026-09-04_GYE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1430_2026-09-04_GYE_LIM",
-      "reservationCode": "DJBJJD",
+      "reservationCode": "DJ***D",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -2552,7 +2552,7 @@
       "flightCode": "LA1449_2026-09-06_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1449_2026-09-06_LIM_GYE",
-      "reservationCode": "DJBJJD",
+      "reservationCode": "DJ***D",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -2599,7 +2599,7 @@
       "flightCode": "LA1369_2026-09-07_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1369_2026-09-07_GYE_UIO",
-      "reservationCode": "DJBJJD",
+      "reservationCode": "DJ***D",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -2646,7 +2646,7 @@
       "flightCode": "LA1437_2026-09-17_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-09-17_UIO_LIM",
-      "reservationCode": "DLBCVB",
+      "reservationCode": "DL***B",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -2693,7 +2693,7 @@
       "flightCode": "LA2393_2026-08-26_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2026-08-26_MDE_LIM",
-      "reservationCode": "NDJUIB",
+      "reservationCode": "ND***B",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -2740,7 +2740,7 @@
       "flightCode": "LA2392_2026-08-31_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2026-08-31_LIM_MDE",
-      "reservationCode": "NDJUIB",
+      "reservationCode": "ND***B",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -2787,7 +2787,7 @@
       "flightCode": "LA2383_2026-08-13_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2026-08-13_UIO_LIM",
-      "reservationCode": "EXONMW",
+      "reservationCode": "EX***W",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -2834,7 +2834,7 @@
       "flightCode": "LA2383_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2026-09-04_LIM_UIO",
-      "reservationCode": "MXVURS",
+      "reservationCode": "MX***S",
       "passengers": [
         "CARLOS BRUNIS VILLACIS"
       ],
@@ -2881,7 +2881,7 @@
       "flightCode": "LA2465_2026-08-17_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2465_2026-08-17_LIM_UIO",
-      "reservationCode": "USWLVZ",
+      "reservationCode": "US***Z",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -2928,7 +2928,7 @@
       "flightCode": "LA2465_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2465_2026-09-04_LIM_UIO",
-      "reservationCode": "USWLVZ",
+      "reservationCode": "US***Z",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -2975,7 +2975,7 @@
       "flightCode": "LA1437_2026-08-13_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-08-13_UIO_LIM",
-      "reservationCode": "YJRVPI",
+      "reservationCode": "YJ***I",
       "passengers": [
         "DIEGO BRAVO FIGUEROA"
       ],
@@ -3022,7 +3022,7 @@
       "flightCode": "LA2382_2026-08-17_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-08-17_LIM_UIO",
-      "reservationCode": "YJRVPI",
+      "reservationCode": "YJ***I",
       "passengers": [
         "DIEGO BRAVO FIGUEROA"
       ],
@@ -3069,7 +3069,7 @@
       "flightCode": "LA2382_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-09-04_LIM_UIO",
-      "reservationCode": "KMDURU",
+      "reservationCode": "KM***U",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -3116,7 +3116,7 @@
       "flightCode": "LA2389_2026-07-10_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2389_2026-07-10_UIO_LIM",
-      "reservationCode": "QULMWE",
+      "reservationCode": "QU***E",
       "passengers": [
         "JERRY NOLE CONTRERAS"
       ],
@@ -3163,7 +3163,7 @@
       "flightCode": "LA1429_2026-07-15_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1429_2026-07-15_LIM_GYE",
-      "reservationCode": "QULMWE",
+      "reservationCode": "QU***E",
       "passengers": [
         "JERRY NOLE CONTRERAS"
       ],
@@ -3210,7 +3210,7 @@
       "flightCode": "LA1366_2026-07-15_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1366_2026-07-15_GYE_UIO",
-      "reservationCode": "QULMWE",
+      "reservationCode": "QU***E",
       "passengers": [
         "JERRY NOLE CONTRERAS"
       ],
@@ -3257,7 +3257,7 @@
       "flightCode": "LA2389_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2389_2026-09-04_LIM_UIO",
-      "reservationCode": "OZARLU",
+      "reservationCode": "OZ***U",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -3304,7 +3304,7 @@
       "flightCode": "LA1366_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1366_2026-09-04_LIM_UIO",
-      "reservationCode": "QULMWE",
+      "reservationCode": "QU***E",
       "passengers": [
         "JERRY NOLE CONTRERAS"
       ],
@@ -3351,7 +3351,7 @@
       "flightCode": "LA2382_2026-08-03_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-08-03_LIM_UIO",
-      "reservationCode": "KDUHTQ",
+      "reservationCode": "KD***Q",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -3398,7 +3398,7 @@
       "flightCode": "LA2389_2026-07-30_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2389_2026-07-30_UIO_LIM",
-      "reservationCode": "KDUHTQ",
+      "reservationCode": "KD***Q",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -3445,7 +3445,7 @@
       "flightCode": "LA2386_2026-08-03_LIM_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA2386_2026-08-03_LIM_BOG",
-      "reservationCode": "KDHKYA",
+      "reservationCode": "KD***A",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -3492,7 +3492,7 @@
       "flightCode": "LA2386_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2386_2026-09-04_LIM_UIO",
-      "reservationCode": "KDHKYA",
+      "reservationCode": "KD***A",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -3539,7 +3539,7 @@
       "flightCode": "LA1437_2026-07-12_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-07-12_UIO_LIM",
-      "reservationCode": "GTHCTM",
+      "reservationCode": "GT***M",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -3586,7 +3586,7 @@
       "flightCode": "LA2382_2026-07-15_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-07-15_LIM_UIO",
-      "reservationCode": "GTHCTM",
+      "reservationCode": "GT***M",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -3633,7 +3633,7 @@
       "flightCode": "LA2393_2026-07-22_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2026-07-22_MDE_LIM",
-      "reservationCode": "IRKDAM",
+      "reservationCode": "IR***M",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -3680,7 +3680,7 @@
       "flightCode": "LA2392_2026-07-27_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2026-07-27_LIM_MDE",
-      "reservationCode": "IRKDAM",
+      "reservationCode": "IR***M",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -3727,7 +3727,7 @@
       "flightCode": "LA2389_2026-07-09_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2389_2026-07-09_UIO_LIM",
-      "reservationCode": "UYUCKW",
+      "reservationCode": "UY***W",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -3774,7 +3774,7 @@
       "flightCode": "LA2382_2026-07-13_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-07-13_LIM_UIO",
-      "reservationCode": "UYVXHK",
+      "reservationCode": "UY***K",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -3821,7 +3821,7 @@
       "flightCode": "LA2383_2026-07-09_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2026-07-09_UIO_LIM",
-      "reservationCode": "UYVXHK",
+      "reservationCode": "UY***K",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -3868,7 +3868,7 @@
       "flightCode": "LA2393_2026-06-24_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2026-06-24_MDE_LIM",
-      "reservationCode": "LRDHAV",
+      "reservationCode": "LR***V",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -3915,7 +3915,7 @@
       "flightCode": "LA2392_2026-06-29_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2026-06-29_LIM_MDE",
-      "reservationCode": "LRDHAV",
+      "reservationCode": "LR***V",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -3962,7 +3962,7 @@
       "flightCode": "LA1437_2026-06-25_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-06-25_UIO_LIM",
-      "reservationCode": "OFVPUQ",
+      "reservationCode": "OF***Q",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -4009,7 +4009,7 @@
       "flightCode": "LA2382_2026-06-29_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-06-29_LIM_UIO",
-      "reservationCode": "OZARLU",
+      "reservationCode": "OZ***U",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -4056,7 +4056,7 @@
       "flightCode": "LA2389_2026-06-26_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2389_2026-06-26_UIO_LIM",
-      "reservationCode": "OZARLU",
+      "reservationCode": "OZ***U",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -4103,7 +4103,7 @@
       "flightCode": "LA1437_2026-06-17_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-06-17_UIO_LIM",
-      "reservationCode": "KMDURU",
+      "reservationCode": "KM***U",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -4150,7 +4150,7 @@
       "flightCode": "LA2382_2026-06-22_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-06-22_LIM_UIO",
-      "reservationCode": "KMDURU",
+      "reservationCode": "KM***U",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -4197,7 +4197,7 @@
       "flightCode": "LA2383_2026-05-29_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2026-05-29_UIO_LIM",
-      "reservationCode": "MXVURS",
+      "reservationCode": "MX***S",
       "passengers": [
         "CARLOS BRUNIS VILLACIS"
       ],
@@ -4244,7 +4244,7 @@
       "flightCode": "LA1436_2026-06-01_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1436_2026-06-01_LIM_UIO",
-      "reservationCode": "MXVURS",
+      "reservationCode": "MX***S",
       "passengers": [
         "CARLOS BRUNIS VILLACIS"
       ],
@@ -4291,7 +4291,7 @@
       "flightCode": "LA1436_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1436_2026-09-04_LIM_UIO",
-      "reservationCode": "MXVURS",
+      "reservationCode": "MX***S",
       "passengers": [
         "CARLOS BRUNIS VILLACIS"
       ],
@@ -4338,7 +4338,7 @@
       "flightCode": "LA2471_2026-05-28_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2026-05-28_MEX_LIM",
-      "reservationCode": "QPXRHG",
+      "reservationCode": "QP***G",
       "passengers": [
         "DANIELA RAMOS TORRES"
       ],
@@ -4385,7 +4385,7 @@
       "flightCode": "LA2472_2026-06-04_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2026-06-04_LIM_MEX",
-      "reservationCode": "QPXRHG",
+      "reservationCode": "QP***G",
       "passengers": [
         "DANIELA RAMOS TORRES"
       ],
@@ -4432,7 +4432,7 @@
       "flightCode": "LA2471_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2026-09-04_LIM_UIO",
-      "reservationCode": "MUGCUB",
+      "reservationCode": "MU***B",
       "passengers": [
         "CHRISTIAN LERNER ROSALES"
       ],
@@ -4479,7 +4479,7 @@
       "flightCode": "LA2472_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2026-09-04_LIM_UIO",
-      "reservationCode": "MUGCUB",
+      "reservationCode": "MU***B",
       "passengers": [
         "CHRISTIAN LERNER ROSALES"
       ],
@@ -4526,7 +4526,7 @@
       "flightCode": "LA2472_2026-06-05_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2026-06-05_LIM_MEX",
-      "reservationCode": "QPXRHG",
+      "reservationCode": "QP***G",
       "passengers": [
         "DANIELA RAMOS TORRES"
       ],
@@ -4573,7 +4573,7 @@
       "flightCode": "LA2471_2026-05-21_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2026-05-21_MEX_LIM",
-      "reservationCode": "ALSPKN",
+      "reservationCode": "AL***N",
       "passengers": [
         "CIRILO AGUSTIN MARTINEZ"
       ],
@@ -4620,7 +4620,7 @@
       "flightCode": "LA2472_2026-05-25_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2026-05-25_LIM_MEX",
-      "reservationCode": "ALSPKN",
+      "reservationCode": "AL***N",
       "passengers": [
         "CIRILO AGUSTIN MARTINEZ"
       ],
@@ -4667,7 +4667,7 @@
       "flightCode": "LA1437_2026-05-21_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-05-21_UIO_LIM",
-      "reservationCode": "CREAR26",
+      "reservationCode": "CR***6",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -4714,7 +4714,7 @@
       "flightCode": "LA2383_2026-05-21_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2026-05-21_UIO_LIM",
-      "reservationCode": "MDNDWV",
+      "reservationCode": "MD***V",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -4761,7 +4761,7 @@
       "flightCode": "LA2382_2026-05-25_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-05-25_LIM_UIO",
-      "reservationCode": "MDNDWV",
+      "reservationCode": "MD***V",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -4808,7 +4808,7 @@
       "flightCode": "LA1437_2026-05-13_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-05-13_UIO_LIM",
-      "reservationCode": "EEIXXW",
+      "reservationCode": "EE***W",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -4855,7 +4855,7 @@
       "flightCode": "LA2382_2026-05-18_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-05-18_LIM_UIO",
-      "reservationCode": "EEIXXW",
+      "reservationCode": "EE***W",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -4902,7 +4902,7 @@
       "flightCode": "LA2383_2026-05-01_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2026-05-01_UIO_LIM",
-      "reservationCode": "DCYBOW",
+      "reservationCode": "DC***W",
       "passengers": [
         "DIEGO BRAVO FIGUEROA"
       ],
@@ -4949,7 +4949,7 @@
       "flightCode": "LA1429_2026-05-04_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1429_2026-05-04_LIM_GYE",
-      "reservationCode": "DCYBOW",
+      "reservationCode": "DC***W",
       "passengers": [
         "DIEGO BRAVO FIGUEROA"
       ],
@@ -4996,7 +4996,7 @@
       "flightCode": "LA1414_2026-05-04_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1414_2026-05-04_GYE_UIO",
-      "reservationCode": "DCYBOW",
+      "reservationCode": "DC***W",
       "passengers": [
         "DIEGO BRAVO FIGUEROA"
       ],
@@ -5043,7 +5043,7 @@
       "flightCode": "LA1437_2026-04-16_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-04-16_UIO_LIM",
-      "reservationCode": "FEBQFD",
+      "reservationCode": "FE***D",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -5090,7 +5090,7 @@
       "flightCode": "LA2382_2026-04-20_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-04-20_LIM_UIO",
-      "reservationCode": "FEBQFD",
+      "reservationCode": "FE***D",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -5137,7 +5137,7 @@
       "flightCode": "LA2393_2026-04-08_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2026-04-08_MDE_LIM",
-      "reservationCode": "ANNAYF",
+      "reservationCode": "AN***F",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -5184,7 +5184,7 @@
       "flightCode": "LA2392_2026-04-20_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2026-04-20_LIM_MDE",
-      "reservationCode": "ANNAYF",
+      "reservationCode": "AN***F",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -5231,7 +5231,7 @@
       "flightCode": "LA2383_2026-03-26_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2026-03-26_UIO_LIM",
-      "reservationCode": "EEWPTQ",
+      "reservationCode": "EE***Q",
       "passengers": [
         "CARLOS BRUNIS VILLACIS"
       ],
@@ -5278,7 +5278,7 @@
       "flightCode": "LA2382_2026-03-30_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-03-30_LIM_UIO",
-      "reservationCode": "EEWPTQ",
+      "reservationCode": "EE***Q",
       "passengers": [
         "CARLOS BRUNIS VILLACIS"
       ],
@@ -5325,7 +5325,7 @@
       "flightCode": "AM0046_2026-03-12_MEX_LIM",
       "airline": "Aeroméxico",
       "callsign": "AM0046_2026-03-12_MEX_LIM",
-      "reservationCode": "UEVOQS",
+      "reservationCode": "UE***S",
       "passengers": [
         "ANA ELENA MONROY THOMPSON"
       ],
@@ -5372,7 +5372,7 @@
       "flightCode": "LA4906_2026-03-12_BOG_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA4906_2026-03-12_BOG_LIM",
-      "reservationCode": "ITNLJS",
+      "reservationCode": "IT***S",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -5419,7 +5419,7 @@
       "flightCode": "LA2386_2026-03-16_LIM_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA2386_2026-03-16_LIM_BOG",
-      "reservationCode": "ITNLJS",
+      "reservationCode": "IT***S",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -5466,7 +5466,7 @@
       "flightCode": "LA4906_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA4906_2026-09-04_LIM_UIO",
-      "reservationCode": "SLSZLW",
+      "reservationCode": "SL***W",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -5513,7 +5513,7 @@
       "flightCode": "LA2383_2026-01-15_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2026-01-15_UIO_LIM",
-      "reservationCode": "NFZOPN",
+      "reservationCode": "NF***N",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -5560,7 +5560,7 @@
       "flightCode": "LA1436_2026-01-19_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1436_2026-01-19_LIM_UIO",
-      "reservationCode": "NFZOPN",
+      "reservationCode": "NF***N",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -5607,7 +5607,7 @@
       "flightCode": "LA1436_2026-01-20_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1436_2026-01-20_LIM_UIO",
-      "reservationCode": "NFZOPN",
+      "reservationCode": "NF***N",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -5654,7 +5654,7 @@
       "flightCode": "LA2380_2026-03-30_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2380_2026-03-30_LIM_UIO",
-      "reservationCode": "LFKXSN",
+      "reservationCode": "LF***N",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -5701,7 +5701,7 @@
       "flightCode": "LA2380_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2380_2026-09-04_LIM_UIO",
-      "reservationCode": "EXUBMT",
+      "reservationCode": "EX***T",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -5748,7 +5748,7 @@
       "flightCode": "LA1358_2026-03-24_CUE_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1358_2026-03-24_CUE_GYE",
-      "reservationCode": "LSJIQW",
+      "reservationCode": "LS***W",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -5795,7 +5795,7 @@
       "flightCode": "LA1448_2026-03-24_GYE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1448_2026-03-24_GYE_LIM",
-      "reservationCode": "LSJIQW",
+      "reservationCode": "LS***W",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -5842,7 +5842,7 @@
       "flightCode": "LA1358_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1358_2026-09-04_LIM_UIO",
-      "reservationCode": "LSJIQW",
+      "reservationCode": "LS***W",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -5889,7 +5889,7 @@
       "flightCode": "LA1448_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1448_2026-09-04_LIM_UIO",
-      "reservationCode": "LSJIQW",
+      "reservationCode": "LS***W",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -5936,7 +5936,7 @@
       "flightCode": "LA2376_2026-03-19_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2376_2026-03-19_LIM_UIO",
-      "reservationCode": "LIDPQA",
+      "reservationCode": "LI***A",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -5983,7 +5983,7 @@
       "flightCode": "LA2382_2026-03-19_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-03-19_LIM_UIO",
-      "reservationCode": "LIDPQA",
+      "reservationCode": "LI***A",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -6030,7 +6030,7 @@
       "flightCode": "LA1401_2026-03-19_UIO_CUE",
       "airline": "LATAM Airlines",
       "callsign": "LA1401_2026-03-19_UIO_CUE",
-      "reservationCode": "LIDPQA",
+      "reservationCode": "LI***A",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -6077,7 +6077,7 @@
       "flightCode": "LA2376_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2376_2026-09-04_LIM_UIO",
-      "reservationCode": "YBWCSD",
+      "reservationCode": "YB***D",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -6124,7 +6124,7 @@
       "flightCode": "LA1401_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1401_2026-09-04_LIM_UIO",
-      "reservationCode": "LIDPQA",
+      "reservationCode": "LI***A",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -6171,7 +6171,7 @@
       "flightCode": "LA1437_2026-03-11_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-03-11_UIO_LIM",
-      "reservationCode": "AQEPMS",
+      "reservationCode": "AQ***S",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -6218,7 +6218,7 @@
       "flightCode": "LA2382_2026-03-16_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-03-16_LIM_UIO",
-      "reservationCode": "AQEPMS",
+      "reservationCode": "AQ***S",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -6265,7 +6265,7 @@
       "flightCode": "LA1437_2026-03-04_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-03-04_UIO_LIM",
-      "reservationCode": "LNGPGH",
+      "reservationCode": "LN***H",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -6312,7 +6312,7 @@
       "flightCode": "LA2382_2026-03-09_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-03-09_LIM_UIO",
-      "reservationCode": "LNGPGH",
+      "reservationCode": "LN***H",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -6359,7 +6359,7 @@
       "flightCode": "LA2382_2026-02-03_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-02-03_LIM_UIO",
-      "reservationCode": "HNJVVU",
+      "reservationCode": "HN***U",
       "passengers": [
         "MONICA CASTILLO ARMENDARIZ"
       ],
@@ -6406,7 +6406,7 @@
       "flightCode": "LA1430_2026-02-19_GYE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1430_2026-02-19_GYE_LIM",
-      "reservationCode": "AKVVMJ",
+      "reservationCode": "AK***J",
       "passengers": [
         "HAYDIN MENDOZA CLAVIJO"
       ],
@@ -6453,7 +6453,7 @@
       "flightCode": "LA1449_2026-02-22_LIM_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1449_2026-02-22_LIM_GYE",
-      "reservationCode": "AKVVMJ",
+      "reservationCode": "AK***J",
       "passengers": [
         "HAYDIN MENDOZA CLAVIJO"
       ],
@@ -6500,7 +6500,7 @@
       "flightCode": "LA2464_2026-02-19_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2464_2026-02-19_LIM_UIO",
-      "reservationCode": "UEZUFN",
+      "reservationCode": "UE***N",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -6547,7 +6547,7 @@
       "flightCode": "LA2445_2026-02-25_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2445_2026-02-25_LIM_UIO",
-      "reservationCode": "UEZUFN",
+      "reservationCode": "UE***N",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -6594,7 +6594,7 @@
       "flightCode": "LA2464_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2464_2026-09-04_LIM_UIO",
-      "reservationCode": "EQNQHQ",
+      "reservationCode": "EQ***Q",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -6641,7 +6641,7 @@
       "flightCode": "LA2445_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2445_2026-09-04_LIM_UIO",
-      "reservationCode": "UEZUFN",
+      "reservationCode": "UE***N",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -6688,7 +6688,7 @@
       "flightCode": "LA1437_2026-01-28_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-01-28_UIO_LIM",
-      "reservationCode": "DRNBTP",
+      "reservationCode": "DR***P",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -6735,7 +6735,7 @@
       "flightCode": "LA1436_2026-02-02_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1436_2026-02-02_LIM_UIO",
-      "reservationCode": "DRNBTP",
+      "reservationCode": "DR***P",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -6782,7 +6782,7 @@
       "flightCode": "LA2393_2026-02-05_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2026-02-05_MDE_LIM",
-      "reservationCode": "DEOFRM",
+      "reservationCode": "DE***M",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -6829,7 +6829,7 @@
       "flightCode": "LA2392_2026-02-09_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2026-02-09_LIM_MDE",
-      "reservationCode": "DEOFRM",
+      "reservationCode": "DE***M",
       "passengers": [
         "CARLOS GOMEZ GOMEZ"
       ],
@@ -6876,7 +6876,7 @@
       "flightCode": "LA1437_2026-02-05_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1437_2026-02-05_UIO_LIM",
-      "reservationCode": "CMQNXQ",
+      "reservationCode": "CM***Q",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -6923,7 +6923,7 @@
       "flightCode": "LA2382_2026-02-09_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2026-02-09_LIM_UIO",
-      "reservationCode": "CMQNXQ",
+      "reservationCode": "CM***Q",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -6970,7 +6970,7 @@
       "flightCode": "LA2376_2025-12-15_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2376_2025-12-15_LIM_UIO",
-      "reservationCode": "YBWCSD",
+      "reservationCode": "YB***D",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -7017,7 +7017,7 @@
       "flightCode": "LA2375_2025-12-16_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2375_2025-12-16_LIM_UIO",
-      "reservationCode": "YBWCSD",
+      "reservationCode": "YB***D",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -7064,7 +7064,7 @@
       "flightCode": "LA2375_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2375_2026-09-04_LIM_UIO",
-      "reservationCode": "YBWCSD",
+      "reservationCode": "YB***D",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -7111,7 +7111,7 @@
       "flightCode": "LA4906_2025-12-18_BOG_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA4906_2025-12-18_BOG_LIM",
-      "reservationCode": "SLSZLW",
+      "reservationCode": "SL***W",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -7158,7 +7158,7 @@
       "flightCode": "LA2386_2025-12-22_LIM_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA2386_2025-12-22_LIM_BOG",
-      "reservationCode": "SLSZLW",
+      "reservationCode": "SL***W",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -7205,7 +7205,7 @@
       "flightCode": "LA2471_2025-12-17_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2025-12-17_MEX_LIM",
-      "reservationCode": "IICVQP",
+      "reservationCode": "II***P",
       "passengers": [
         "ALONSO SOLARES SALAZAR"
       ],
@@ -7252,7 +7252,7 @@
       "flightCode": "LA2472_2025-12-22_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2025-12-22_LIM_MEX",
-      "reservationCode": "NSVZYW",
+      "reservationCode": "NS***W",
       "passengers": [
         "JUAN ARREOLA MORALES"
       ],
@@ -7299,7 +7299,7 @@
       "flightCode": "LA2471_2025-12-10_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2025-12-10_MEX_LIM",
-      "reservationCode": "AYBRBS",
+      "reservationCode": "AY***S",
       "passengers": [
         "JUAN ARREOLA MORALES"
       ],
@@ -7346,7 +7346,7 @@
       "flightCode": "LA2472_2025-12-15_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2025-12-15_LIM_MEX",
-      "reservationCode": "AYBRBS",
+      "reservationCode": "AY***S",
       "passengers": [
         "JUAN ARREOLA MORALES"
       ],
@@ -7393,7 +7393,7 @@
       "flightCode": "LA2471_2025-12-18_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2025-12-18_MEX_LIM",
-      "reservationCode": "NSVZYW",
+      "reservationCode": "NS***W",
       "passengers": [
         "JUAN ARREOLA MORALES"
       ],
@@ -7440,7 +7440,7 @@
       "flightCode": "LA2395_2025-11-26_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2395_2025-11-26_UIO_LIM",
-      "reservationCode": "NEXJKO",
+      "reservationCode": "NE***O",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -7487,7 +7487,7 @@
       "flightCode": "LA2382_2025-12-01_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2025-12-01_LIM_UIO",
-      "reservationCode": "NEXJKO",
+      "reservationCode": "NE***O",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -7534,7 +7534,7 @@
       "flightCode": "LA2395_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2395_2026-09-04_LIM_UIO",
-      "reservationCode": "NEXJKO",
+      "reservationCode": "NE***O",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -7581,7 +7581,7 @@
       "flightCode": "LA2464_2025-11-27_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2464_2025-11-27_LIM_UIO",
-      "reservationCode": "EQNQHQ",
+      "reservationCode": "EQ***Q",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -7628,7 +7628,7 @@
       "flightCode": "LA2380_2025-12-01_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2380_2025-12-01_LIM_UIO",
-      "reservationCode": "EQNQHQ",
+      "reservationCode": "EQ***Q",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -7675,7 +7675,7 @@
       "flightCode": "LA1427_2025-11-13_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1427_2025-11-13_UIO_LIM",
-      "reservationCode": "LLUYBT",
+      "reservationCode": "LL***T",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -7722,7 +7722,7 @@
       "flightCode": "LA2382_2025-11-17_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2025-11-17_LIM_UIO",
-      "reservationCode": "DKFTWQ",
+      "reservationCode": "DK***Q",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -7769,7 +7769,7 @@
       "flightCode": "LA1427_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1427_2026-09-04_LIM_UIO",
-      "reservationCode": "USYMMM",
+      "reservationCode": "US***M",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -7816,7 +7816,7 @@
       "flightCode": "LA1427_2025-11-04_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1427_2025-11-04_UIO_LIM",
-      "reservationCode": "SBKGTP",
+      "reservationCode": "SB***P",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -7863,7 +7863,7 @@
       "flightCode": "LA1426_2025-11-05_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2025-11-05_LIM_UIO",
-      "reservationCode": "SBKGTP",
+      "reservationCode": "SB***P",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -7910,7 +7910,7 @@
       "flightCode": "LA1426_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2026-09-04_LIM_UIO",
-      "reservationCode": "EMETBE",
+      "reservationCode": "EM***E",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -7957,7 +7957,7 @@
       "flightCode": "LA2383_2025-11-14_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2025-11-14_UIO_LIM",
-      "reservationCode": "DKFTWQ",
+      "reservationCode": "DK***Q",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -8004,7 +8004,7 @@
       "flightCode": "LA2471_2025-11-12_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2025-11-12_MEX_LIM",
-      "reservationCode": "DJYRBM",
+      "reservationCode": "DJ***M",
       "passengers": [
         "ALONSO SOLARES SALAZAR"
       ],
@@ -8051,7 +8051,7 @@
       "flightCode": "LA2472_2025-11-17_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2025-11-17_LIM_MEX",
-      "reservationCode": "DJYRBM",
+      "reservationCode": "DJ***M",
       "passengers": [
         "ALONSO SOLARES SALAZAR"
       ],
@@ -8098,7 +8098,7 @@
       "flightCode": "LA2383_2025-10-23_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2025-10-23_UIO_LIM",
-      "reservationCode": "UMINEQ",
+      "reservationCode": "UM***Q",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -8145,7 +8145,7 @@
       "flightCode": "LA2382_2025-10-27_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2025-10-27_LIM_UIO",
-      "reservationCode": "UMINEQ",
+      "reservationCode": "UM***Q",
       "passengers": [
         "JULIO NARVAEZ MORA"
       ],
@@ -8192,7 +8192,7 @@
       "flightCode": "LA2393_2025-11-05_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2025-11-05_MDE_LIM",
-      "reservationCode": "OLOHYI",
+      "reservationCode": "OL***I",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -8239,7 +8239,7 @@
       "flightCode": "LA2392_2025-11-10_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2025-11-10_LIM_MDE",
-      "reservationCode": "OLOHYI",
+      "reservationCode": "OL***I",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -8286,7 +8286,7 @@
       "flightCode": "LA2394_2025-11-09_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2394_2025-11-09_LIM_UIO",
-      "reservationCode": "HDGONJ",
+      "reservationCode": "HD***J",
       "passengers": [
         "JOSE SANCHEZ MORENO"
       ],
@@ -8333,7 +8333,7 @@
       "flightCode": "LA2383_2025-11-13_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2025-11-13_UIO_LIM",
-      "reservationCode": "HDGONJ",
+      "reservationCode": "HD***J",
       "passengers": [
         "JOSE SANCHEZ MORENO"
       ],
@@ -8380,7 +8380,7 @@
       "flightCode": "LA2394_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2394_2026-09-04_LIM_UIO",
-      "reservationCode": "HDGONJ",
+      "reservationCode": "HD***J",
       "passengers": [
         "JOSE SANCHEZ MORENO"
       ],
@@ -8427,7 +8427,7 @@
       "flightCode": "LA7554_2025-10-09_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA7554_2025-10-09_MEX_LIM",
-      "reservationCode": "WNWWJJ",
+      "reservationCode": "WN***J",
       "passengers": [
         "JESUS ACOSTA RODRIGUEZ"
       ],
@@ -8474,7 +8474,7 @@
       "flightCode": "LA2471_2025-10-09_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2025-10-09_MEX_LIM",
-      "reservationCode": "WNWWJJ",
+      "reservationCode": "WN***J",
       "passengers": [
         "JESUS ACOSTA RODRIGUEZ"
       ],
@@ -8521,7 +8521,7 @@
       "flightCode": "LA2472_2025-10-13_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2025-10-13_LIM_MEX",
-      "reservationCode": "WNWWJJ",
+      "reservationCode": "WN***J",
       "passengers": [
         "JESUS ACOSTA RODRIGUEZ"
       ],
@@ -8568,7 +8568,7 @@
       "flightCode": "LA7598_2025-10-13_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA7598_2025-10-13_MEX_LIM",
-      "reservationCode": "WNWWJJ",
+      "reservationCode": "WN***J",
       "passengers": [
         "JESUS ACOSTA RODRIGUEZ"
       ],
@@ -8615,7 +8615,7 @@
       "flightCode": "LA7554_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA7554_2026-09-04_LIM_UIO",
-      "reservationCode": "WNWWJJ",
+      "reservationCode": "WN***J",
       "passengers": [
         "JESUS ACOSTA RODRIGUEZ"
       ],
@@ -8662,7 +8662,7 @@
       "flightCode": "LA7598_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA7598_2026-09-04_LIM_UIO",
-      "reservationCode": "WNWWJJ",
+      "reservationCode": "WN***J",
       "passengers": [
         "JESUS ACOSTA RODRIGUEZ"
       ],
@@ -8709,7 +8709,7 @@
       "flightCode": "LA2383_2025-10-09_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2025-10-09_UIO_LIM",
-      "reservationCode": "WFJRGN",
+      "reservationCode": "WF***N",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -8756,7 +8756,7 @@
       "flightCode": "LA2382_2025-10-13_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2025-10-13_LIM_UIO",
-      "reservationCode": "WFJRGN",
+      "reservationCode": "WF***N",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -8803,7 +8803,7 @@
       "flightCode": "LA2393_2025-10-01_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2025-10-01_MDE_LIM",
-      "reservationCode": "LEBSHV",
+      "reservationCode": "LE***V",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -8850,7 +8850,7 @@
       "flightCode": "LA2392_2025-10-06_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2025-10-06_LIM_MDE",
-      "reservationCode": "LEBSHV",
+      "reservationCode": "LE***V",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -8897,7 +8897,7 @@
       "flightCode": "LA2383_2025-09-18_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2025-09-18_UIO_LIM",
-      "reservationCode": "OINDBB",
+      "reservationCode": "OI***B",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -8944,7 +8944,7 @@
       "flightCode": "LA1426_2025-09-21_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2025-09-21_LIM_UIO",
-      "reservationCode": "OINDBB",
+      "reservationCode": "OI***B",
       "passengers": [
         "LEANDRO BRUNIS AVILES"
       ],
@@ -8991,7 +8991,7 @@
       "flightCode": "LA1427_2025-09-04_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1427_2025-09-04_UIO_LIM",
-      "reservationCode": "CXYPFC",
+      "reservationCode": "CX***C",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -9038,7 +9038,7 @@
       "flightCode": "LA2382_2025-09-08_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2025-09-08_LIM_UIO",
-      "reservationCode": "CXYPFC",
+      "reservationCode": "CX***C",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -9085,7 +9085,7 @@
       "flightCode": "LA2393_2025-09-04_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2025-09-04_MDE_LIM",
-      "reservationCode": "AEWHLH",
+      "reservationCode": "AE***H",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -9132,7 +9132,7 @@
       "flightCode": "LA2392_2025-09-08_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2025-09-08_LIM_MDE",
-      "reservationCode": "AEWHLH",
+      "reservationCode": "AE***H",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -9179,7 +9179,7 @@
       "flightCode": "LA2471_2025-09-04_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2025-09-04_MEX_LIM",
-      "reservationCode": "SLDFMH",
+      "reservationCode": "SL***H",
       "passengers": [
         "JUAN ARREOLA MORALES"
       ],
@@ -9226,7 +9226,7 @@
       "flightCode": "LA2472_2025-09-08_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2025-09-08_LIM_MEX",
-      "reservationCode": "SLDFMH",
+      "reservationCode": "SL***H",
       "passengers": [
         "JUAN ARREOLA MORALES"
       ],
@@ -9273,7 +9273,7 @@
       "flightCode": "LA2393_2025-08-27_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2025-08-27_MDE_LIM",
-      "reservationCode": "QSFVBS",
+      "reservationCode": "QS***S",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -9320,7 +9320,7 @@
       "flightCode": "LA2412_2025-08-31_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2412_2025-08-31_LIM_MDE",
-      "reservationCode": "QSFVBS",
+      "reservationCode": "QS***S",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -9367,7 +9367,7 @@
       "flightCode": "LA2412_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2412_2026-09-04_LIM_UIO",
-      "reservationCode": "QSFVBS",
+      "reservationCode": "QS***S",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -9414,7 +9414,7 @@
       "flightCode": "LA1426_2025-08-17_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2025-08-17_LIM_UIO",
-      "reservationCode": "WBMCBK",
+      "reservationCode": "WB***K",
       "passengers": [
         "JESSENIA ARIAS VILLALTA"
       ],
@@ -9461,7 +9461,7 @@
       "flightCode": "LA2381_2025-08-14_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2381_2025-08-14_LIM_UIO",
-      "reservationCode": "EXUBMT",
+      "reservationCode": "EX***T",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -9508,7 +9508,7 @@
       "flightCode": "LA2380_2025-08-18_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2380_2025-08-18_LIM_UIO",
-      "reservationCode": "EXUBMT",
+      "reservationCode": "EX***T",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -9555,7 +9555,7 @@
       "flightCode": "LA2381_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2381_2026-09-04_LIM_UIO",
-      "reservationCode": "EXUBMT",
+      "reservationCode": "EX***T",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -9602,7 +9602,7 @@
       "flightCode": "LA1427_2025-06-26_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1427_2025-06-26_UIO_LIM",
-      "reservationCode": "USYMMM",
+      "reservationCode": "US***M",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -9649,7 +9649,7 @@
       "flightCode": "LA2388_2025-06-30_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2388_2025-06-30_LIM_UIO",
-      "reservationCode": "USYMMM",
+      "reservationCode": "US***M",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -9696,7 +9696,7 @@
       "flightCode": "LA2388_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2388_2026-09-04_LIM_UIO",
-      "reservationCode": "USYMMM",
+      "reservationCode": "US***M",
       "passengers": [
         "MARIA PATINO GALARRAGA"
       ],
@@ -9743,7 +9743,7 @@
       "flightCode": "LA2387_2025-07-31_BOG_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2387_2025-07-31_BOG_LIM",
-      "reservationCode": "CREAR26",
+      "reservationCode": "CR***6",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -9790,7 +9790,7 @@
       "flightCode": "LA4905_2025-08-04_LIM_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA4905_2025-08-04_LIM_BOG",
-      "reservationCode": "CREAR26",
+      "reservationCode": "CR***6",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -9837,7 +9837,7 @@
       "flightCode": "LA2387_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2387_2026-09-04_LIM_UIO",
-      "reservationCode": "UVHZFV",
+      "reservationCode": "UV***V",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -9884,7 +9884,7 @@
       "flightCode": "LA2471_2025-07-30_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2025-07-30_MEX_LIM",
-      "reservationCode": "WVDGNL",
+      "reservationCode": "WV***L",
       "passengers": [
         "ALONSO SOLARES SALAZAR"
       ],
@@ -9931,7 +9931,7 @@
       "flightCode": "LA2472_2025-08-04_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2025-08-04_LIM_MEX",
-      "reservationCode": "WVDGNL",
+      "reservationCode": "WV***L",
       "passengers": [
         "ALONSO SOLARES SALAZAR"
       ],
@@ -9978,7 +9978,7 @@
       "flightCode": "LA2383_2025-07-10_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2025-07-10_UIO_LIM",
-      "reservationCode": "LMGCXD",
+      "reservationCode": "LM***D",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -10025,7 +10025,7 @@
       "flightCode": "LA1426_2025-07-13_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2025-07-13_LIM_UIO",
-      "reservationCode": "LMGCXD",
+      "reservationCode": "LM***D",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -10072,7 +10072,7 @@
       "flightCode": "LA2383_2025-06-26_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2025-06-26_UIO_LIM",
-      "reservationCode": "ADQDRW",
+      "reservationCode": "AD***W",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -10119,7 +10119,7 @@
       "flightCode": "LA2382_2025-06-30_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2382_2025-06-30_LIM_UIO",
-      "reservationCode": "ADQDRW",
+      "reservationCode": "AD***W",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -10166,7 +10166,7 @@
       "flightCode": "LA2387_2025-06-26_BOG_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2387_2025-06-26_BOG_LIM",
-      "reservationCode": "UVHZFV",
+      "reservationCode": "UV***V",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -10213,7 +10213,7 @@
       "flightCode": "LA4905_2025-06-30_LIM_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA4905_2025-06-30_LIM_BOG",
-      "reservationCode": "UVHZFV",
+      "reservationCode": "UV***V",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -10260,7 +10260,7 @@
       "flightCode": "LA2471_2025-06-26_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2025-06-26_MEX_LIM",
-      "reservationCode": "UAFNJS",
+      "reservationCode": "UA***S",
       "passengers": [
         "JUAN ARREOLA MORALES"
       ],
@@ -10307,7 +10307,7 @@
       "flightCode": "LA2472_2025-06-30_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2025-06-30_LIM_MEX",
-      "reservationCode": "UAFNJS",
+      "reservationCode": "UA***S",
       "passengers": [
         "JUAN ARREOLA MORALES"
       ],
@@ -10354,7 +10354,7 @@
       "flightCode": "LA2389_2025-06-18_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2389_2025-06-18_UIO_LIM",
-      "reservationCode": "QZVDUY",
+      "reservationCode": "QZ***Y",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -10401,7 +10401,7 @@
       "flightCode": "LA1426_2025-06-22_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2025-06-22_LIM_UIO",
-      "reservationCode": "QZVDUY",
+      "reservationCode": "QZ***Y",
       "passengers": [
         "EDISON SOSA CARRERA"
       ],
@@ -10448,7 +10448,7 @@
       "flightCode": "LA2383_2025-06-05_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2383_2025-06-05_UIO_LIM",
-      "reservationCode": "KOBJJV",
+      "reservationCode": "KO***V",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -10495,7 +10495,7 @@
       "flightCode": "LA1426_2025-06-08_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2025-06-08_LIM_UIO",
-      "reservationCode": "KOBJJV",
+      "reservationCode": "KO***V",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -10542,7 +10542,7 @@
       "flightCode": "LA1436_2025-06-05_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1436_2025-06-05_LIM_UIO",
-      "reservationCode": "KZNOJE",
+      "reservationCode": "KZ***E",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -10589,7 +10589,7 @@
       "flightCode": "LA2369_2025-06-09_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2369_2025-06-09_LIM_UIO",
-      "reservationCode": "KZNOJE",
+      "reservationCode": "KZ***E",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -10636,7 +10636,7 @@
       "flightCode": "LA2369_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA2369_2026-09-04_LIM_UIO",
-      "reservationCode": "KZNOJE",
+      "reservationCode": "KZ***E",
       "passengers": [
         "FERNANDO ARAGON"
       ],
@@ -10683,7 +10683,7 @@
       "flightCode": "LA1450_2025-05-22_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1450_2025-05-22_UIO_LIM",
-      "reservationCode": "YRHPHQ",
+      "reservationCode": "YR***Q",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -10730,7 +10730,7 @@
       "flightCode": "LA1426_2025-05-25_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2025-05-25_LIM_UIO",
-      "reservationCode": "YRHPHQ",
+      "reservationCode": "YR***Q",
       "passengers": [
         "ERNESTO DIAZ PABON"
       ],
@@ -10777,7 +10777,7 @@
       "flightCode": "LA1450_2026-09-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1450_2026-09-04_LIM_UIO",
-      "reservationCode": "EMETBE",
+      "reservationCode": "EM***E",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -10824,7 +10824,7 @@
       "flightCode": "LA2471_2025-05-22_MEX_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2471_2025-05-22_MEX_LIM",
-      "reservationCode": "MUGCUB",
+      "reservationCode": "MU***B",
       "passengers": [
         "CHRISTIAN LERNER ROSALES"
       ],
@@ -10871,7 +10871,7 @@
       "flightCode": "LA2472_2025-05-26_LIM_MEX",
       "airline": "LATAM Airlines",
       "callsign": "LA2472_2025-05-26_LIM_MEX",
-      "reservationCode": "MUGCUB",
+      "reservationCode": "MU***B",
       "passengers": [
         "CHRISTIAN LERNER ROSALES"
       ],
@@ -10918,7 +10918,7 @@
       "flightCode": "LA2393_2025-05-14_MDE_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA2393_2025-05-14_MDE_LIM",
-      "reservationCode": "INBIOP",
+      "reservationCode": "IN***P",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -10965,7 +10965,7 @@
       "flightCode": "LA2392_2025-05-26_LIM_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA2392_2025-05-26_LIM_MDE",
-      "reservationCode": "INBIOP",
+      "reservationCode": "IN***P",
       "passengers": [
         "MILDRED MUNOZ VASQUEZ"
       ],
@@ -11012,7 +11012,7 @@
       "flightCode": "LA1426_2025-05-12_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2025-05-12_LIM_UIO",
-      "reservationCode": "CXTZSE",
+      "reservationCode": "CX***E",
       "passengers": [
         "LINID VALENCIA HINCAPIE"
       ],
@@ -11059,7 +11059,7 @@
       "flightCode": "LA1450_2025-05-15_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1450_2025-05-15_UIO_LIM",
-      "reservationCode": "CXTZSE",
+      "reservationCode": "CX***E",
       "passengers": [
         "LINID VALENCIA HINCAPIE"
       ],
@@ -11106,7 +11106,7 @@
       "flightCode": "LA1450_2025-05-01_UIO_LIM",
       "airline": "LATAM Airlines",
       "callsign": "LA1450_2025-05-01_UIO_LIM",
-      "reservationCode": "EMETBE",
+      "reservationCode": "EM***E",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -11153,7 +11153,7 @@
       "flightCode": "LA1426_2025-05-04_LIM_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1426_2025-05-04_LIM_UIO",
-      "reservationCode": "EMETBE",
+      "reservationCode": "EM***E",
       "passengers": [
         "ELMER IDROBO ANDRADE"
       ],
@@ -11200,7 +11200,7 @@
       "flightCode": "AV045_2026-09-23_MEX_BOG",
       "airline": "Avianca",
       "callsign": "AV045_2026-09-23_MEX_BOG",
-      "reservationCode": "C6VQ3P",
+      "reservationCode": "C6***P",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -11247,7 +11247,7 @@
       "flightCode": "AV5200_2026-09-23_BOG_SAN",
       "airline": "Avianca",
       "callsign": "AV5200_2026-09-23_BOG_SAN",
-      "reservationCode": "C6VQ3P",
+      "reservationCode": "C6***P",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -11294,7 +11294,7 @@
       "flightCode": "AV5201_2026-10-05_SAN_BOG",
       "airline": "Avianca",
       "callsign": "AV5201_2026-10-05_SAN_BOG",
-      "reservationCode": "C6VQ3P",
+      "reservationCode": "C6***P",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -11341,7 +11341,7 @@
       "flightCode": "AV186_2026-10-05_BOG_MEX",
       "airline": "Avianca",
       "callsign": "AV186_2026-10-05_BOG_MEX",
-      "reservationCode": "C6VQ3P",
+      "reservationCode": "C6***P",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -11388,7 +11388,7 @@
       "flightCode": "LA1375_2026-10-16_UIO_CUE",
       "airline": "LATAM Airlines",
       "callsign": "LA1375_2026-10-16_UIO_CUE",
-      "reservationCode": "HKCCPW",
+      "reservationCode": "HK***W",
       "passengers": [
         "DIEGO BRAVO"
       ],
@@ -11435,7 +11435,7 @@
       "flightCode": "LA1386_2026-10-19_CUE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1386_2026-10-19_CUE_UIO",
-      "reservationCode": "HKCCPW",
+      "reservationCode": "HK***W",
       "passengers": [
         "DIEGO BRAVO"
       ],
@@ -11482,7 +11482,7 @@
       "flightCode": "AV1604_2026-09-11_UIO_CUE",
       "airline": "Avianca",
       "callsign": "AV1604_2026-09-11_UIO_CUE",
-      "reservationCode": "BDST6Y",
+      "reservationCode": "BD***Y",
       "passengers": [
         "Carlos Brunis"
       ],
@@ -11529,7 +11529,7 @@
       "flightCode": "AV1605_2026-09-14_CUE_UIO",
       "airline": "Avianca",
       "callsign": "AV1605_2026-09-14_CUE_UIO",
-      "reservationCode": "BDST6Y",
+      "reservationCode": "BD***Y",
       "passengers": [
         "Carlos Brunis"
       ],
@@ -11576,7 +11576,7 @@
       "flightCode": "LA1441_2026-10-15_BOG_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1441_2026-10-15_BOG_UIO",
-      "reservationCode": "SIKEQF",
+      "reservationCode": "SI***F",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -11623,7 +11623,7 @@
       "flightCode": "LA1442_2026-10-26_UIO_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA1442_2026-10-26_UIO_BOG",
-      "reservationCode": "SIKEQF",
+      "reservationCode": "SI***F",
       "passengers": [
         "MICHAEL BOADA RUBIANO"
       ],
@@ -11670,7 +11670,7 @@
       "flightCode": "AV8385_2026-09-24_BOG_GYE",
       "airline": "Avianca",
       "callsign": "AV8385_2026-09-24_BOG_GYE",
-      "reservationCode": "ARQ5S4",
+      "reservationCode": "AR***4",
       "passengers": [
         "Michael Andres Boada Rubiano"
       ],
@@ -11717,7 +11717,7 @@
       "flightCode": "AV8384_2026-09-28_GYE_BOG",
       "airline": "Avianca",
       "callsign": "AV8384_2026-09-28_GYE_BOG",
-      "reservationCode": "ARQ5S4",
+      "reservationCode": "AR***4",
       "passengers": [
         "Michael Andres Boada Rubiano"
       ],
@@ -11764,7 +11764,7 @@
       "flightCode": "LA1441_2026-09-09_BOG_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1441_2026-09-09_BOG_UIO",
-      "reservationCode": "FKIMWS",
+      "reservationCode": "FK***S",
       "passengers": [
         "MICHAEL ANDRES BOADA RUBIANO"
       ],
@@ -11811,7 +11811,7 @@
       "flightCode": "LA1440_2026-09-14_UIO_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA1440_2026-09-14_UIO_BOG",
-      "reservationCode": "FKIMWS",
+      "reservationCode": "FK***S",
       "passengers": [
         "MICHAEL ANDRES BOADA RUBIANO"
       ],
@@ -11858,7 +11858,7 @@
       "flightCode": "LA1373_2026-09-23_UIO_CUE",
       "airline": "LATAM Airlines",
       "callsign": "LA1373_2026-09-23_UIO_CUE",
-      "reservationCode": "KOEKOL",
+      "reservationCode": "KO***L",
       "passengers": [
         "MILDRED MUNOZ"
       ],
@@ -11905,7 +11905,7 @@
       "flightCode": "AV9243_2026-09-23_MDE_BOG",
       "airline": "Avianca",
       "callsign": "AV9243_2026-09-23_MDE_BOG",
-      "reservationCode": "CTIHPR",
+      "reservationCode": "CT***R",
       "passengers": [
         "Mildred Munoz"
       ],
@@ -11952,7 +11952,7 @@
       "flightCode": "AV117_2026-09-23_BOG_UIO",
       "airline": "Avianca",
       "callsign": "AV117_2026-09-23_BOG_UIO",
-      "reservationCode": "CTIHPR",
+      "reservationCode": "CT***R",
       "passengers": [
         "Mildred Munoz"
       ],
@@ -11999,7 +11999,7 @@
       "flightCode": "AV1609_2026-09-28_CUE_UIO",
       "airline": "Avianca",
       "callsign": "AV1609_2026-09-28_CUE_UIO",
-      "reservationCode": "CTIHPR",
+      "reservationCode": "CT***R",
       "passengers": [
         "Mildred Munoz"
       ],
@@ -12046,7 +12046,7 @@
       "flightCode": "AV158_2026-09-28_UIO_MDE",
       "airline": "Avianca",
       "callsign": "AV158_2026-09-28_UIO_MDE",
-      "reservationCode": "CTIHPR",
+      "reservationCode": "CT***R",
       "passengers": [
         "Mildred Munoz"
       ],
@@ -12093,7 +12093,7 @@
       "flightCode": "LA1379_2026-10-15_UIO_CUE",
       "airline": "LATAM Airlines",
       "callsign": "LA1379_2026-10-15_UIO_CUE",
-      "reservationCode": "AUQCOD",
+      "reservationCode": "AU***D",
       "passengers": [
         "LEANDRO EMILIO BRUNIS AVILES"
       ],
@@ -12140,7 +12140,7 @@
       "flightCode": "LA1356_2026-10-18_CUE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1356_2026-10-18_CUE_UIO",
-      "reservationCode": "AUQCOD",
+      "reservationCode": "AU***D",
       "passengers": [
         "LEANDRO EMILIO BRUNIS AVILES"
       ],
@@ -12187,7 +12187,7 @@
       "flightCode": "LA1377_2026-09-03_UIO_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1377_2026-09-03_UIO_GYE",
-      "reservationCode": "QAIKHC",
+      "reservationCode": "QA***C",
       "passengers": [
         "LEANDRO EMILIO BRUNIS AVILES"
       ],
@@ -12234,7 +12234,7 @@
       "flightCode": "LA1378_2026-09-07_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1378_2026-09-07_GYE_UIO",
-      "reservationCode": "QAIKHC",
+      "reservationCode": "QA***C",
       "passengers": [
         "LEANDRO EMILIO BRUNIS AVILES"
       ],
@@ -12281,7 +12281,7 @@
       "flightCode": "LA1379_2026-09-10_UIO_CUE",
       "airline": "LATAM Airlines",
       "callsign": "LA1379_2026-09-10_UIO_CUE",
-      "reservationCode": "UGZXMI",
+      "reservationCode": "UG***I",
       "passengers": [
         "LEANDRO EMILIO BRUNIS AVILES"
       ],
@@ -12328,7 +12328,7 @@
       "flightCode": "LA1356_2026-09-13_CUE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1356_2026-09-13_CUE_UIO",
-      "reservationCode": "UGZXMI",
+      "reservationCode": "UG***I",
       "passengers": [
         "LEANDRO EMILIO BRUNIS AVILES"
       ],
@@ -12375,7 +12375,7 @@
       "flightCode": "CM121_2026-10-08_MEX_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM121_2026-10-08_MEX_PTY",
-      "reservationCode": "BBQTLG",
+      "reservationCode": "BB***G",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -12422,7 +12422,7 @@
       "flightCode": "CM213_2026-10-08_PTY_GYE",
       "airline": "Copa Airlines",
       "callsign": "CM213_2026-10-08_PTY_GYE",
-      "reservationCode": "BBQTLG",
+      "reservationCode": "BB***G",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -12469,7 +12469,7 @@
       "flightCode": "CM313_2026-10-12_GYE_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM313_2026-10-12_GYE_PTY",
-      "reservationCode": "BBQTLG",
+      "reservationCode": "BB***G",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -12516,7 +12516,7 @@
       "flightCode": "CM120_2026-10-12_PTY_MEX",
       "airline": "Copa Airlines",
       "callsign": "CM120_2026-10-12_PTY_MEX",
-      "reservationCode": "BBQTLG",
+      "reservationCode": "BB***G",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -12563,7 +12563,7 @@
       "flightCode": "CM137_2026-09-24_MEX_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM137_2026-09-24_MEX_PTY",
-      "reservationCode": "AR4QO4",
+      "reservationCode": "AR***4",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -12610,7 +12610,7 @@
       "flightCode": "CM159_2026-09-24_PTY_UIO",
       "airline": "Copa Airlines",
       "callsign": "CM159_2026-09-24_PTY_UIO",
-      "reservationCode": "CUW2KL",
+      "reservationCode": "CU***L",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -12657,7 +12657,7 @@
       "flightCode": "CM718_2026-09-28_UIO_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM718_2026-09-28_UIO_PTY",
-      "reservationCode": "CUW2KL",
+      "reservationCode": "CU***L",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -12704,7 +12704,7 @@
       "flightCode": "CM188_2026-09-28_PTY_MEX",
       "airline": "Copa Airlines",
       "callsign": "CM188_2026-09-28_PTY_MEX",
-      "reservationCode": "CUW2KL",
+      "reservationCode": "CU***L",
       "passengers": [
         "Mauricio Perez Robles"
       ],
@@ -12751,7 +12751,7 @@
       "flightCode": "LA1351_2026-10-30_UIO_GYE",
       "airline": "LATAM Airlines",
       "callsign": "LA1351_2026-10-30_UIO_GYE",
-      "reservationCode": "HZBJNM",
+      "reservationCode": "HZ***M",
       "passengers": [
         "ELMER ANDRES IDROBO ANDRADE"
       ],
@@ -12798,7 +12798,7 @@
       "flightCode": "LA1378_2026-11-02_GYE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1378_2026-11-02_GYE_UIO",
-      "reservationCode": "HZBJNM",
+      "reservationCode": "HZ***M",
       "passengers": [
         "ELMER ANDRES IDROBO ANDRADE"
       ],
@@ -12845,7 +12845,7 @@
       "flightCode": "LA1375_2026-10-02_UIO_CUE",
       "airline": "LATAM Airlines",
       "callsign": "LA1375_2026-10-02_UIO_CUE",
-      "reservationCode": "HXFFUJ",
+      "reservationCode": "HX***J",
       "passengers": [
         "ELMER ANDRES IDROBO ANDRADE"
       ],
@@ -12892,7 +12892,7 @@
       "flightCode": "LA1386_2026-10-05_CUE_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1386_2026-10-05_CUE_UIO",
-      "reservationCode": "BBAGXG",
+      "reservationCode": "BB***G",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -12939,7 +12939,7 @@
       "flightCode": "AV1638_2026-10-29_UIO_GYE",
       "airline": "Avianca",
       "callsign": "AV1638_2026-10-29_UIO_GYE",
-      "reservationCode": "CSV7X3",
+      "reservationCode": "CS***3",
       "passengers": [
         "Maria De Lourdes Patino"
       ],
@@ -12986,7 +12986,7 @@
       "flightCode": "AV1623_2026-11-02_GYE_UIO",
       "airline": "Avianca",
       "callsign": "AV1623_2026-11-02_GYE_UIO",
-      "reservationCode": "CSV7X3",
+      "reservationCode": "CS***3",
       "passengers": [
         "Maria De Lourdes Patino"
       ],
@@ -13033,7 +13033,7 @@
       "flightCode": "LA4025_2026-10-07_MDE_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA4025_2026-10-07_MDE_BOG",
-      "reservationCode": "KFIODT",
+      "reservationCode": "KF***T",
       "passengers": [
         "CARLOS ANDRES GOMEZ"
       ],
@@ -13080,7 +13080,7 @@
       "flightCode": "LA1443_2026-10-07_BOG_UIO",
       "airline": "LATAM Airlines",
       "callsign": "LA1443_2026-10-07_BOG_UIO",
-      "reservationCode": "KFIODT",
+      "reservationCode": "KF***T",
       "passengers": [
         "CARLOS ANDRES GOMEZ"
       ],
@@ -13127,7 +13127,7 @@
       "flightCode": "LA1440_2026-10-12_UIO_BOG",
       "airline": "LATAM Airlines",
       "callsign": "LA1440_2026-10-12_UIO_BOG",
-      "reservationCode": "KFIODT",
+      "reservationCode": "KF***T",
       "passengers": [
         "CARLOS ANDRES GOMEZ"
       ],
@@ -13174,7 +13174,7 @@
       "flightCode": "LA4024_2026-10-12_BOG_MDE",
       "airline": "LATAM Airlines",
       "callsign": "LA4024_2026-10-12_BOG_MDE",
-      "reservationCode": "KFIODT",
+      "reservationCode": "KF***T",
       "passengers": [
         "CARLOS ANDRES GOMEZ"
       ],
@@ -13221,7 +13221,7 @@
       "flightCode": "AV9337_2026-10-15_MDE_BOG",
       "airline": "Avianca",
       "callsign": "AV9337_2026-10-15_MDE_BOG",
-      "reservationCode": "CR55P4",
+      "reservationCode": "CR***4",
       "passengers": [
         "Carlos Andres Gomez"
       ],
@@ -13268,7 +13268,7 @@
       "flightCode": "AV125_2026-10-15_BOG_UIO",
       "airline": "Avianca",
       "callsign": "AV125_2026-10-15_BOG_UIO",
-      "reservationCode": "CR55P4",
+      "reservationCode": "CR***4",
       "passengers": [
         "Carlos Andres Gomez"
       ],
@@ -13315,7 +13315,7 @@
       "flightCode": "AV124_2026-10-19_UIO_BOG",
       "airline": "Avianca",
       "callsign": "AV124_2026-10-19_UIO_BOG",
-      "reservationCode": "CR55P4",
+      "reservationCode": "CR***4",
       "passengers": [
         "Carlos Andres Gomez"
       ],
@@ -13362,7 +13362,7 @@
       "flightCode": "AV9354_2026-10-19_BOG_MDE",
       "airline": "Avianca",
       "callsign": "AV9354_2026-10-19_BOG_MDE",
-      "reservationCode": "CR55P4",
+      "reservationCode": "CR***4",
       "passengers": [
         "Carlos Andres Gomez"
       ],
@@ -13409,7 +13409,7 @@
       "flightCode": "AV9311_2026-09-02_MDE_BOG",
       "airline": "Avianca",
       "callsign": "AV9311_2026-09-02_MDE_BOG",
-      "reservationCode": "CR3TMM",
+      "reservationCode": "CR***M",
       "passengers": [
         "Carlos Andres Gomez"
       ],
@@ -13456,7 +13456,7 @@
       "flightCode": "AV8373_2026-09-02_BOG_UIO",
       "airline": "Avianca",
       "callsign": "AV8373_2026-09-02_BOG_UIO",
-      "reservationCode": "CR3TMM",
+      "reservationCode": "CR***M",
       "passengers": [
         "Carlos Andres Gomez"
       ],
@@ -13503,7 +13503,7 @@
       "flightCode": "AV158_2026-09-17_UIO_MDE",
       "airline": "Avianca",
       "callsign": "AV158_2026-09-17_UIO_MDE",
-      "reservationCode": "ADYL9O",
+      "reservationCode": "AD***O",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -13550,7 +13550,7 @@
       "flightCode": "UA2760_2026-09-24_SAN_IAH",
       "airline": "United Airlines",
       "callsign": "UA2760_2026-09-24_SAN_IAH",
-      "reservationCode": "CTGG5Y",
+      "reservationCode": "CT***Y",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -13597,7 +13597,7 @@
       "flightCode": "UA1034_2026-09-24_IAH_PTY",
       "airline": "United Airlines",
       "callsign": "UA1034_2026-09-24_IAH_PTY",
-      "reservationCode": "CTGG5Y",
+      "reservationCode": "CT***Y",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -13644,7 +13644,7 @@
       "flightCode": "CM301_2026-09-24_PTY_GYE",
       "airline": "Copa Airlines",
       "callsign": "CM301_2026-09-24_PTY_GYE",
-      "reservationCode": "CTGG5Y",
+      "reservationCode": "CT***Y",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -13691,7 +13691,7 @@
       "flightCode": "CM300_2026-09-28_GYE_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM300_2026-09-28_GYE_PTY",
-      "reservationCode": "AR4QO4",
+      "reservationCode": "AR***4",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -13738,7 +13738,7 @@
       "flightCode": "CM847_2026-09-28_PTY_SAN",
       "airline": "Copa Airlines",
       "callsign": "CM847_2026-09-28_PTY_SAN",
-      "reservationCode": "CTGG5Y",
+      "reservationCode": "CT***Y",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -13785,7 +13785,7 @@
       "flightCode": "CM850_2026-09-14_SAN_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM850_2026-09-14_SAN_PTY",
-      "reservationCode": "AA9RNI",
+      "reservationCode": "AA***I",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -13832,7 +13832,7 @@
       "flightCode": "CM829_2026-09-15_PTY_UIO",
       "airline": "Copa Airlines",
       "callsign": "CM829_2026-09-15_PTY_UIO",
-      "reservationCode": "AA9RNI",
+      "reservationCode": "AA***I",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -13879,7 +13879,7 @@
       "flightCode": "UA2760_2026-10-29_SAN_IAH",
       "airline": "United Airlines",
       "callsign": "UA2760_2026-10-29_SAN_IAH",
-      "reservationCode": "CUSJT9",
+      "reservationCode": "CU***9",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -13926,7 +13926,7 @@
       "flightCode": "UA1034_2026-10-29_IAH_PTY",
       "airline": "United Airlines",
       "callsign": "UA1034_2026-10-29_IAH_PTY",
-      "reservationCode": "CUSJT9",
+      "reservationCode": "CU***9",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -13973,7 +13973,7 @@
       "flightCode": "CM301_2026-10-29_PTY_GYE",
       "airline": "Copa Airlines",
       "callsign": "CM301_2026-10-29_PTY_GYE",
-      "reservationCode": "CUSJT9",
+      "reservationCode": "CU***9",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -14020,7 +14020,7 @@
       "flightCode": "CM300_2026-11-02_GYE_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM300_2026-11-02_GYE_PTY",
-      "reservationCode": "CUSJT9",
+      "reservationCode": "CU***9",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -14067,7 +14067,7 @@
       "flightCode": "CM847_2026-11-02_PTY_SAN",
       "airline": "Copa Airlines",
       "callsign": "CM847_2026-11-02_PTY_SAN",
-      "reservationCode": "CUSJT9",
+      "reservationCode": "CU***9",
       "passengers": [
         "Ana Elena Monroy Thompson"
       ],
@@ -14114,7 +14114,7 @@
       "flightCode": "AV1604_2026-10-29_UIO_CUE",
       "airline": "Avianca",
       "callsign": "AV1604_2026-10-29_UIO_CUE",
-      "reservationCode": "ADAHS5",
+      "reservationCode": "AD***5",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14161,7 +14161,7 @@
       "flightCode": "AV1607_2026-11-01_CUE_UIO",
       "airline": "Avianca",
       "callsign": "AV1607_2026-11-01_CUE_UIO",
-      "reservationCode": "ADAHS5",
+      "reservationCode": "AD***5",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14208,7 +14208,7 @@
       "flightCode": "AM684_2026-10-28_MEX_UIO",
       "airline": "Aeroméxico",
       "callsign": "AM684_2026-10-28_MEX_UIO",
-      "reservationCode": "AD8JYS",
+      "reservationCode": "AD***S",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14255,7 +14255,7 @@
       "flightCode": "AM685_2026-11-02_UIO_MEX",
       "airline": "Aeroméxico",
       "callsign": "AM685_2026-11-02_UIO_MEX",
-      "reservationCode": "AD8JYS",
+      "reservationCode": "AD***S",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14302,7 +14302,7 @@
       "flightCode": "CM137_2026-09-16_MEX_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM137_2026-09-16_MEX_PTY",
-      "reservationCode": "CTBM5V",
+      "reservationCode": "CT***V",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14349,7 +14349,7 @@
       "flightCode": "CM378_2026-09-16_PTY_GYE",
       "airline": "Copa Airlines",
       "callsign": "CM378_2026-09-16_PTY_GYE",
-      "reservationCode": "CTBM5V",
+      "reservationCode": "CT***V",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14396,7 +14396,7 @@
       "flightCode": "CM300_2026-09-21_GYE_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM300_2026-09-21_GYE_PTY",
-      "reservationCode": "CTBM5V",
+      "reservationCode": "CT***V",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14443,7 +14443,7 @@
       "flightCode": "CM136_2026-09-21_PTY_MEX",
       "airline": "Copa Airlines",
       "callsign": "CM136_2026-09-21_PTY_MEX",
-      "reservationCode": "CTBM5V",
+      "reservationCode": "CT***V",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14490,7 +14490,7 @@
       "flightCode": "CM137_2026-10-21_MEX_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM137_2026-10-21_MEX_PTY",
-      "reservationCode": "BBWFJT",
+      "reservationCode": "BB***T",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14537,7 +14537,7 @@
       "flightCode": "CM378_2026-10-21_PTY_GYE",
       "airline": "Copa Airlines",
       "callsign": "CM378_2026-10-21_PTY_GYE",
-      "reservationCode": "BBWFJT",
+      "reservationCode": "BB***T",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14584,7 +14584,7 @@
       "flightCode": "CM300_2026-10-26_GYE_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM300_2026-10-26_GYE_PTY",
-      "reservationCode": "BBWFJT",
+      "reservationCode": "BB***T",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14631,7 +14631,7 @@
       "flightCode": "CM136_2026-10-26_PTY_MEX",
       "airline": "Copa Airlines",
       "callsign": "CM136_2026-10-26_PTY_MEX",
-      "reservationCode": "BBWFJT",
+      "reservationCode": "BB***T",
       "passengers": [
         "Juan Angel Arreola"
       ],
@@ -14678,7 +14678,7 @@
       "flightCode": "AM685_2026-10-19_UIO_MEX",
       "airline": "Aeroméxico",
       "callsign": "AM685_2026-10-19_UIO_MEX",
-      "reservationCode": "CRULO5",
+      "reservationCode": "CR***5",
       "passengers": [
         "Cirilo Agustin Martinez"
       ],
@@ -14725,7 +14725,7 @@
       "flightCode": "CM137_2026-10-15_MEX_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM137_2026-10-15_MEX_PTY",
-      "reservationCode": "CROTT9",
+      "reservationCode": "CR***9",
       "passengers": [
         "Cirilo Agustin Martinez"
       ],
@@ -14772,7 +14772,7 @@
       "flightCode": "CM159_2026-10-15_PTY_UIO",
       "airline": "Copa Airlines",
       "callsign": "CM159_2026-10-15_PTY_UIO",
-      "reservationCode": "CROTT9",
+      "reservationCode": "CR***9",
       "passengers": [
         "Cirilo Agustin Martinez"
       ],
@@ -14819,7 +14819,7 @@
       "flightCode": "CM137_2026-09-10_MEX_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM137_2026-09-10_MEX_PTY",
-      "reservationCode": "ACK8F7",
+      "reservationCode": "AC***7",
       "passengers": [
         "Cirilo Agustin Martinez"
       ],
@@ -14866,7 +14866,7 @@
       "flightCode": "CM159_2026-09-10_PTY_UIO",
       "airline": "Copa Airlines",
       "callsign": "CM159_2026-09-10_PTY_UIO",
-      "reservationCode": "ACK8F7",
+      "reservationCode": "AC***7",
       "passengers": [
         "Cirilo Agustin Martinez"
       ],
@@ -14913,7 +14913,7 @@
       "flightCode": "CM210_2026-09-21_UIO_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM210_2026-09-21_UIO_PTY",
-      "reservationCode": "ACK8F7",
+      "reservationCode": "AC***7",
       "passengers": [
         "Cirilo Agustin Martinez"
       ],
@@ -14960,7 +14960,7 @@
       "flightCode": "CM120_2026-09-21_PTY_MEX",
       "airline": "Copa Airlines",
       "callsign": "CM120_2026-09-21_PTY_MEX",
-      "reservationCode": "ACK8F7",
+      "reservationCode": "AC***7",
       "passengers": [
         "Cirilo Agustin Martinez"
       ],
@@ -15007,7 +15007,7 @@
       "flightCode": "AV1608_2026-10-01_UIO_CUE",
       "airline": "Avianca",
       "callsign": "AV1608_2026-10-01_UIO_CUE",
-      "reservationCode": "BBCZ7K",
+      "reservationCode": "BB***K",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -15054,7 +15054,7 @@
       "flightCode": "AM684_2026-09-30_MEX_UIO",
       "airline": "Aeroméxico",
       "callsign": "AM684_2026-09-30_MEX_UIO",
-      "reservationCode": "BBAGXG",
+      "reservationCode": "BB***G",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -15101,7 +15101,7 @@
       "flightCode": "AM685_2026-10-05_UIO_MEX",
       "airline": "Aeroméxico",
       "callsign": "AM685_2026-10-05_UIO_MEX",
-      "reservationCode": "BBAGXG",
+      "reservationCode": "BB***G",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -15148,7 +15148,7 @@
       "flightCode": "AM684_2026-09-16_MEX_UIO",
       "airline": "Aeroméxico",
       "callsign": "AM684_2026-09-16_MEX_UIO",
-      "reservationCode": "BAPB7B",
+      "reservationCode": "BA***B",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -15195,7 +15195,7 @@
       "flightCode": "AM685_2026-09-21_UIO_MEX",
       "airline": "Aeroméxico",
       "callsign": "AM685_2026-09-21_UIO_MEX",
-      "reservationCode": "CRYW3P",
+      "reservationCode": "CR***P",
       "passengers": [
         "Jesus Adrian Acosta Rodriguez"
       ],
@@ -15242,7 +15242,7 @@
       "flightCode": "AM685_2026-10-26_UIO_MEX",
       "airline": "Aeroméxico",
       "callsign": "AM685_2026-10-26_UIO_MEX",
-      "reservationCode": "CSU7VM",
+      "reservationCode": "CS***M",
       "passengers": [
         "Jesus Adrian Acosta Rodriguez"
       ],
@@ -15289,7 +15289,7 @@
       "flightCode": "CM137_2026-10-22_MEX_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM137_2026-10-22_MEX_PTY",
-      "reservationCode": "AWY6RB",
+      "reservationCode": "AW***B",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -15336,7 +15336,7 @@
       "flightCode": "CM159_2026-10-22_PTY_UIO",
       "airline": "Copa Airlines",
       "callsign": "CM159_2026-10-22_PTY_UIO",
-      "reservationCode": "AWY6RB",
+      "reservationCode": "AW***B",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -15383,7 +15383,7 @@
       "flightCode": "CM378_2026-09-24_PTY_GYE",
       "airline": "Copa Airlines",
       "callsign": "CM378_2026-09-24_PTY_GYE",
-      "reservationCode": "AR4QO4",
+      "reservationCode": "AR***4",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -15430,7 +15430,7 @@
       "flightCode": "CM136_2026-09-28_PTY_MEX",
       "airline": "Copa Airlines",
       "callsign": "CM136_2026-09-28_PTY_MEX",
-      "reservationCode": "AR4QO4",
+      "reservationCode": "AR***4",
       "passengers": [
         "Alonso Solares Salazar"
       ],
@@ -15477,7 +15477,7 @@
       "flightCode": "CM121_2026-10-22_MEX_PTY",
       "airline": "Copa Airlines",
       "callsign": "CM121_2026-10-22_MEX_PTY",
-      "reservationCode": "CRZSXI",
+      "reservationCode": "CR***I",
       "passengers": [
         "Jesus Adrian Acosta Rodriguez"
       ],
@@ -15524,7 +15524,7 @@
       "flightCode": "CM152_2026-10-22_PTY_UIO",
       "airline": "Copa Airlines",
       "callsign": "CM152_2026-10-22_PTY_UIO",
-      "reservationCode": "CRZSXI",
+      "reservationCode": "CR***I",
       "passengers": [
         "Jesus Adrian Acosta Rodriguez"
       ],
@@ -15571,7 +15571,7 @@
       "flightCode": "AM684_2026-09-14_MEX_UIO",
       "airline": "Aeroméxico",
       "callsign": "AM684_2026-09-14_MEX_UIO",
-      "reservationCode": "CRYW3P",
+      "reservationCode": "CR***P",
       "passengers": [
         "Jesus Adrian Acosta Rodriguez"
       ],
